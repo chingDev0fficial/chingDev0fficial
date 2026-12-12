@@ -172,7 +172,7 @@ I continuously explore new technologies, experiment with different programming l
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chingdev0fficial&bg_color=141321&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
+<img width="100%" src="https://gitshine.com/graph?username=chingdev0fficial&bg_color=141321&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
 
 </div>
 
